@@ -1,0 +1,1 @@
+import{o as e,t}from"./Sections-mhuSLVN2.js";import{n,r}from"./Extra-BsWztsMk.js";import{i}from"./index-FgD_GnW-.js";var a=i(),o=()=>(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)(n,{title:`Solutions`,sub:`How coaches, agencies and online stores use LeadPilots to automate WhatsApp sales.`}),(0,a.jsx)(r,{}),(0,a.jsx)(e,{}),(0,a.jsx)(t,{})]});export{o as component};

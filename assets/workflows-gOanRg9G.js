@@ -1,0 +1,1 @@
+import{n as e,o as t,t as n}from"./Sections-mhuSLVN2.js";import{n as r}from"./Extra-BsWztsMk.js";import{i}from"./index-FgD_GnW-.js";var a=i(),o=()=>(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)(r,{title:`Workflows`,sub:`Build auto-replies, payment follow-ups and broadcast schedules without code.`}),(0,a.jsx)(e,{}),(0,a.jsx)(t,{}),(0,a.jsx)(n,{})]});export{o as component};

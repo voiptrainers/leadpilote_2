@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./Sections-mhuSLVN2.js";import{i as r}from"./index-FgD_GnW-.js";var i=r(),a=()=>(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(t,{}),(0,i.jsx)(e,{}),(0,i.jsx)(n,{})]});export{a as component};
